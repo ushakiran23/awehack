@@ -1,0 +1,16 @@
+[
+  {
+    "speaker": "Target",
+    "start": 0.28,
+    "end": 2.6,
+    "text": "",
+    "confidence": 0.924
+  },
+  {
+    "speaker": "Target",
+    "start": 2.61,
+    "end": 2.98,
+    "text": "",
+    "confidence": 0.905
+  }
+]
